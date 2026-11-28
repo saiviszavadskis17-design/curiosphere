@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://saiviszavadskis17-design.github.io/curiosphere/sitemap.xml
